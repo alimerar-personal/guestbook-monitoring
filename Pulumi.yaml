@@ -1,0 +1,6 @@
+name: components
+runtime:
+  name: nodejs
+  options:
+    packagemanager: npm
+description: Kubernetes Guestbook with Prometheus and Grafana monitoring

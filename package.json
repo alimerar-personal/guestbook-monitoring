@@ -1,0 +1,15 @@
+{
+  "name": "guestbook-monitoring",
+  "main": "index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^18",
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@pulumi/pulumi": "^3",
+    "@pulumi/kubernetes": "^4"
+  }
+}
